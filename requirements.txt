@@ -1,0 +1,30 @@
+# Embedding
+sentence-transformers>=3.0.0
+
+# Vector math & ML
+numpy>=1.26.0
+scikit-learn>=1.5.0
+hdbscan>=0.8.38
+umap-learn>=0.5.6
+
+# Data
+pandas>=2.2.0
+
+# Visualization
+plotly>=5.22.0
+matplotlib>=3.9.0
+
+# Data sources
+alpaca-py>=0.30.0
+yfinance>=0.2.36
+gdelt>=0.1.10
+
+# Storage
+lancedb>=0.8.0
+
+# Async
+aiohttp>=3.9.0
+
+# Utils
+python-dotenv>=1.0.0
+tqdm>=4.66.0

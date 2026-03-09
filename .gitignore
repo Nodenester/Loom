@@ -1,0 +1,45 @@
+# Data (too large for git)
+data/
+models/
+*.db
+*.sqlite
+
+# Model weights
+*.pt
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+.venv/
+
+# Environment — CONTAINS REAL API KEYS
+.env
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/
+
+# ML tracking
+wandb/
+
+# JS (if any)
+node_modules/
